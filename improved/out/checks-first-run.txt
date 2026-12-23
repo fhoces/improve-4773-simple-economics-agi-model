@@ -1,0 +1,24 @@
+PASS  T1 cloud A: m_A = min(1, w K_C), the paper's closed form  largest gap 0.0011
+PASS  T2 s_v never above m_A or m_H  
+PASS  T3 a second solver agrees  largest gap 3.8e-10
+PASS  T4 fixed policy equals the closed form of the linear law  largest gap 6.9e-13
+PASS  T5 half the step changes nothing  largest gap 2.5e-04
+PASS  T6 constant inputs reach the printed steady states  3.6e-14
+PASS  P1 cloud A: m_A never falls as K_C rises and reaches 1  0.126 0.251 0.501 1.000 1.000 1.000 1.000 1.000
+PASS  P2 cloud A: m_H rises with S_nm and B, falls with w and latency  S_nm 0.5, 1, 2: 0.557 0.676 0.779
+PASS  P3 cloud A: in the limit s_v = m_H and the gap = 1 - s_v (equation 22)  s_v 0.676, gap 0.324
+note  cloud A, K_C 1 2 4 8 with S_nm = 1/K_C: m_A 0.501 1.000 1.000 1.000; s_v 0.340 0.557 0.431 0.313
+PASS  P1 cloud B: m_A never falls as K_C rises and reaches 1  0.168 0.415 0.813 1.000 1.000 1.000 1.000 1.000
+PASS  P2 cloud B: m_H rises with S_nm and B, falls with w and latency  S_nm 0.5, 1, 2: 0.557 0.676 0.779
+PASS  P3 cloud B: in the limit s_v = m_H and the gap = 1 - s_v (equation 22)  s_v 0.676, gap 0.324
+note  cloud B, K_C 1 2 4 8 with S_nm = 1/K_C: m_A 0.813 1.000 1.000 1.000; s_v 0.550 0.557 0.431 0.313
+PASS  F2 dashed Tsim=0.2: within 4 percent  3 of 3 points, 0 not readable; largest gap 1.21 percent
+PASS  F2 dashed Tsim=0.45: within 4 percent  3 of 3 points, 0 not readable; largest gap 0.42 percent
+PASS  F2 fixed policy: within 4 percent  17 of 17 points, 0 not readable; largest gap 0.72 percent
+PASS  F2 adaptive policy: within 4 percent  10 of 10 points, 1 not readable; largest gap 0.34 percent
+PASS  F3 dashed Tnm=0.5: within 4 percent  15 of 15 points, 0 not readable; largest gap 0.34 percent
+PASS  F3 no response: within 4 percent  9 of 9 points, 4 not readable; largest gap 0.29 percent
+PASS  F3 always high: within 4 percent  16 of 16 points, 0 not readable; largest gap 0.54 percent
+PASS  F3 adaptive: within 4 percent  11 of 11 points, 5 not readable; largest gap 0.27 percent
+FAIL  F1 s_v of cloud B against the printed 0.59 (soft: the cloud is fitted to the picture)  0.5497 against 0.59
+note  cloud A, the model as written with K_C = 1: s_v 0.3396; it cannot pass m_A = w K_C = 0.5

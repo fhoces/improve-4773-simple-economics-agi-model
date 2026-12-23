@@ -1,0 +1,15 @@
+PASS  Figure 2, fixed policy: solution by hand against run_figures.py, largest gap 4.9e-07
+PASS  Figure 2, adaptive policy: solution by hand against run_figures.py, largest gap 5.0e-04
+PASS  Figure 3, no response: solution by hand against run_figures.py, largest gap 5.0e-07
+PASS  Figure 3, always high: solution by hand against run_figures.py, largest gap 5.0e-07
+PASS  Figure 3, adaptive: solution by hand against run_figures.py, largest gap 3.9e-05
+PASS  readings not used for a setting, in the plan's comparison: 91, largest gap 1.21 percent
+PASS  readings not used for a setting, not in it: 92, largest gap 1.83 percent
+note  height of the first dot of Figure 2: read 1.5748, ours 1.5731
+note  height of the second dot of Figure 2: read 1.5748, ours 1.5740
+note  Figure 2, red curve, automation rising as time to the power 0.75: largest gap 8.9 percent
+note  Figure 2, red curve, automation rising as time to the power 1: largest gap 0.4 percent
+note  Figure 2, red curve, automation rising as time to the power 1.25: largest gap 6.3 percent
+note  Figure 2, red curve, automation rising as time to the power 2: largest gap 11.3 percent
+note  2,000 made-up tasks, spread of log c_H 1.5, verified share 0.606: the reader keeps 479 markers and finds a spread of 2.11 (cloud B uses 2.2)
+note  2,000 made-up tasks, spread of log c_H 1.6, verified share 0.595: the reader keeps 508 markers and finds a spread of 2.17 (cloud B uses 2.2)

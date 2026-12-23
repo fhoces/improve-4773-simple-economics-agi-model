@@ -1,0 +1,27 @@
+setting	value	where it comes from
+d	0.4	right end of the lowest dashed line reads 0.1289: equals 0.05/d
+T_m0	0.8	left end of the lowest dashed line reads 2.1239: equals (T_m0 + 0.05)/d
+S0	1.5	solid red curve at m_A = 0 reads 1.5116
+m_step1	0.38	dot on the figure reads 0.3796
+m_step2	0.52	dot on the figure reads 0.5192
+S_floor	0.6	dotted line reads 0.6079
+speed_m	0.05	solid red curve at m_A = 1 reads 0.3787; m_A rises linearly in time (our choice)
+eta	0.6	low dashed line at a gap of 0.5 reads 0.2514: equals 0.1/(0.1 + 0.5 eta)
+gap0	0.05	reads 0.0502
+tau0	0.95	reads 0.9511
+gap1	0.99	reads 0.9893
+speed_gap	0.2	solid red curve at its right end reads 0.309; the gap rises linearly in time (our choice)
+w	0.5	vertical dashed line reads 0.4989
+B	2.0	horizontal dashed line reads 2.0443 (log scale)
+beta_a	1.6	cloud B: Beta law with the mean 0.320 and variance 0.0365 of 353 separate markers
+beta_b	3.4	same
+logn_mu	-0.3	cloud B and A: mean of log c_H over the same markers
+logn_sigma	2.2	standard deviation of the same
+n_tasks	200000	ours; the paper does not state the number
+seed	4773	ours
+K_C_cloud_A	1.0	ours; the horizontal axis of Figure 1 ends at 1
+T_sim	0.05, 0.2, 0.45	printed, legend of Figure 2
+T_nm	0.1, 0.5; step at a gap of 0.40	printed, Figure 3 and its note
+T_m(m_A)	T_m0 (1 - m_A)	printed, note of Figure 2
+c_A and c_H	independent	ours
+cloud A	i uniform on [0, 1], c_A = i/K_C	equation (19)
