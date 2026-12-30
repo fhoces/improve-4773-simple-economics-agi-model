@@ -5,8 +5,8 @@
 | Study | Some Simple Economics of AGI |
 | Authors | Christian Catalini, Xiang Hui and Jane Wu, 2026 |
 | Version used | arXiv 2602.20946 version 2, 25 February 2026, https://arxiv.org/abs/2602.20946 |
-| Census score before | 3 of 7: a theoretical model stated in full, with no number of its own; no code published |
-| Census score after | 4 of 7: code now exists for the model and its three figures; marks "our code", "settings read off the authors' figures or chosen by us" |
+| Census score before | 2 of 6: a theoretical model stated in full, with no number of its own; no code published |
+| Census score after | 3 of 6: code now exists for the model and its three figures; marks "our code", "settings read off the authors' figures or chosen by us" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol; the second check was made by another run of the same model |
 | Cost | 3.58 dollars at API list prices: 2.03 for the searches, the code and its checks and 1.55 for the second check and this repository |
