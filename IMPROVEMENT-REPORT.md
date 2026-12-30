@@ -106,3 +106,7 @@ Everything is in `improved/`.
 - `out/`: the readings, the choices, the series, the checks and the drawing. `out/first-reading/` keeps the first reading of the images,
   whose faults (legend lines and neighbouring curves mixed in) were corrected before the model was run, and the readings as they stood at
   the first comparison, whose result is in `out/checks-first-run.txt`.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change. Figure 1, 0.550 against 0.59 (6.8 percent below), falls within the band. No match with the paper's main output is claimed, since that output is a statement in words.
